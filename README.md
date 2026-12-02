@@ -86,6 +86,12 @@ in LP2, ring closure and coordinate range in LP1, and the hash in LP5 are checke
 | [Contour Alley Designer](https://github.com/viridisconservation/contour-alley-designer) | Each design run that passes its checks writes a Land Package with labelled figures and no coordinates. |
 | Global Soil Intelligence Project | Not yet. |
 
+### What the format is for
+
+One piece of land is worked on at three scales: a field design, a landowner's parcel plan, and a town or valley's backbone of retained forest ([what Dendritic Forest Management is](https://github.com/jdhart81/hdfm-framework/blob/main/docs/DFM_DEFINITION.md)). The Land Package is how a result is meant to pass between the tools at those scales with its sources and limits attached.
+
+That passage is not complete today. VergeCommon writes a Land Package and does not read one. The Contour Alley Designer's packages hold no coordinates, so they cannot be placed on a map. Until those two are closed, a result moves between the tools by hand.
+
 ## Limits
 
 - Version 1 has no raster layers and no time series.
